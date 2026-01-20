@@ -1,0 +1,27 @@
+# Models
+*.pth
+*.zip
+*.index
+logs/
+
+# Media
+*.mp4
+*.wav
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv*/
+.env
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large Docs (Uncomment if you want to keep them off GitHub)
+# *.pdf
